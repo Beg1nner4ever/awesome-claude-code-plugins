@@ -401,6 +401,7 @@ Community-maintained plugin marketplaces you can add to access additional plugin
 
 ## Resources
 - [Claudebin](https://claudebin.com) ([GitHub](https://github.com/wunderlabs-dev/claudebin.com/)) - A minimalistic tool for publishing and sharing Claude coding sessions.
+- [mods4claude](https://mods4claude.com) - Searchable directory of Claude Code mods (plugins that register function hooks), with install commands and what each mod hooks into.
 
 ## Tutorials
 
